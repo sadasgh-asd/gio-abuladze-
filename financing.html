@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financing — Direct Automotives</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="brand">&#10148; Direct Automotives</a>
+    <nav class="menu">
+      <a href="pre-owned.html">Pre-Owned</a>
+      <a href="new-inventory.html">New Inventory</a>
+      <a href="financing.html" class="active-link">Financing</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="banner-top">
+    <h1>Financing</h1>
+    <p>[ Simple, Quick &amp; Best Rates ]</p>
+  </section>
+
+  <section class="wrap">
+    <h2>Apply now</h2>
+    <p class="subtext">Fill in your details and we will contact you asap!</p>
+
+    <form class="loan-form" onsubmit="event.preventDefault(); alert('Sent!'); this.reset();">
+      <div class="two-col">
+        <input type="text" placeholder="First Name *" required />
+        <input type="text" placeholder="Last Name *" required />
+      </div>
+      <div class="two-col">
+        <input type="email" placeholder="Email *" required />
+        <input type="text" placeholder="Subject" />
+      </div>
+      <textarea rows="4" placeholder="Message"></textarea>
+      <button type="submit" class="orange-btn">Contact us &#8599;</button>
+    </form>
+  </section>
+
+  <section id="contact" class="visit dark-area">
+    <div class="visit-left">
+      <h2>Visit us &amp; drive<br />away with your<br />new car!</h2>
+      <p>info@mysite.com</p>
+      <p>500 Terry Francine Street,<br />San Francisco, CA 94158</p>
+      <p>123-456-7890<br />123-456-7890</p>
+    </div>
+    <iframe
+      title="Location Map"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-122.4005%2C37.7685%2C-122.3820%2C37.7785&amp;layer=mapnik&amp;marker=37.7706%2C-122.3879"
+    ></iframe>
+  </section>
+
+  <footer class="footer dark-area">
+    <div class="big-name">Direct<br />Automotives</div>
+    <p>&copy; 2035 by Direct Automotives</p>
+  </footer>
+
+</body>
+</html>
